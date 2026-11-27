@@ -116,13 +116,13 @@ Fusion MediaIn ID Update v2
 IMPORTED + RELINKED
   AI_for_Meds_R2_v03 | V2 | Adjustment Clip @ 00:04:15:03 | fx WippCam | MediaIn2
   Clip: AIMed_lists_BG_loop30.mov
-  Path: /Volumes/WD_Black/Infaprim/AI Medical/Collect/Заставки/AIMed_lists_BG_loop30.mov
+  Path: /Volumes/WD_Black/Project/AIMed_lists_BG_loop30.mov
   ID:   970d96e0-7f73-462d-9cd4-13981f265fe1 -> 2a673c1e-5ea7-43ea-b2c0-7bb4b61d97bc
 
 RELINKED (path)
   API_TEST | V2 | Adjustment Clip @ 00:04:15:03 | fx WippCam | MediaIn2
   Clip: AIMed_lists_BG_loop30.mov
-  Path: /Volumes/WD_Black/Infaprim/AI Medical/Collect/Заставки/AIMed_lists_BG_loop30.mov
+  Path: /Volumes/WD_Black/Project/AIMed_lists_BG_loop30.mov
   ID:   970d96e0-7f73-462d-9cd4-13981f265fe1 -> 2a673c1e-5ea7-43ea-b2c0-7bb4b61d97bc
 
 ========================================
